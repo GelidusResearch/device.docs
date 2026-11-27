@@ -121,13 +121,11 @@ esphome:
   name: ${id_prefix}
   min_version: "2026.2.0"
   friendly_name: ${friendly_name}
-#  project:
-#    name: Gelidus Research.GRGDO1 Garage Door Controller #Required if using homebridge-ratgdo
-#    version: "1.0"
+  project:
+    name: Gelidus Research.GRGDO1 Garage Door Controller
+    version: "2.5"
   comment: "ESP32: Garage Door Opener"
-  platformio_options:
-    build_flags:
-      - -Wl,--wrap=esp_panic_handler
+er
 
 wifi:
   power_save_mode: none
